@@ -40,6 +40,8 @@ Reading the first 8 words from `Vmem map` => `105 2 105 258 0 0 245 3`.
 
 Searching for this sequence in xmsmall.boot results in one match, located at offset 10948.
 
+![Hexdump](https://i.imgur.com/7b2cSo8.png)
+
 This ends up agreeing with Hobbes' OOZESnapshot:
 
 ![Hobbes Transcript](https://i.imgur.com/D2PsWJD.png)
